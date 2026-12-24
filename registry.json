@@ -3,8 +3,8 @@
   "manifest_uri": "https://raw.githubusercontent.com/OpenScribbler/moat/moat-registry/registry.json",
   "name": "moat-spec-registry",
   "operator": "Holden Hewett",
-  "updated_at": "2026-12-23T00:08:20Z",
-  "expires": "2026-12-26T00:08:20Z",
+  "updated_at": "2026-12-24T00:08:25Z",
+  "expires": "2026-12-27T00:08:25Z",
   "self_published": true,
   "registry_signing_profile": {
     "issuer": "https://token.actions.githubusercontent.com",
